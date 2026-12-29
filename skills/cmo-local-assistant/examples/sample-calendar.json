@@ -1,0 +1,68 @@
+{
+  "brand": "Qahwa House",
+  "month": "February 2027",
+  "market": "Saudi Arabia > Riyadh",
+  "language": "ar",
+  "narrative": "قهوتك جزء من يومك، مو مجرد كوب. Fictional sample brand: format reference only.",
+  "pillars": [
+    {"name": "طقوس الصباح", "description": "Morning rituals: the audience's real routine before work"},
+    {"name": "يوم التأسيس", "description": "Founding Day pride through Saudi coffee heritage"},
+    {"name": "خلف الكواليس", "description": "Behind the scenes: roasting, baristas, sourcing"}
+  ],
+  "key_dates": [
+    {"date": "2027-02-22", "occasion": "يوم التأسيس / Founding Day", "note": "Sample date only: always verify each year"}
+  ],
+  "platform_plan": [
+    {"platform": "Snapchat", "tier": "Primary", "reason": "Daily habit for Riyadh 18–34; behind-the-scenes Stories fit cafés"},
+    {"platform": "TikTok", "tier": "Primary", "reason": "Discovery for new branches; barista POV content"},
+    {"platform": "Instagram", "tier": "Secondary", "reason": "Menu, carousels, DM orders"},
+    {"platform": "X", "tier": "Test", "reason": "Founding Day trend hashtag: test reach, metric = impressions"}
+  ],
+  "brand_colors": {"primary": "3B2A20", "accent": "C8913A"},
+  "posts": [
+    {
+      "week": 1, "date": "2027-02-01", "best_time": "07:30", "platform": "Snapchat",
+      "pillar": "طقوس الصباح", "topic": "First coffee of the day", "format": "Story series (6 snaps)",
+      "language": "Saudi Najdi",
+      "hook": "وش أول شي تسويه إذا صحيت؟",
+      "stories_plan": "Snap 1: سؤال على الشاشة (poll: قهوة ☕ / جوال 📱) | Snap 2: الباريستا يفتح الفرع 6:30 | Snap 3: صوت الطحن | Snap 4: أول كوب | Snap 5: quiz وش نوع البن؟ | Snap 6: رابط الطلب",
+      "caption": "صباحكم قهوة ☕ صوّتوا!",
+      "back_translation": "What's the first thing you do when you wake up? / Good morning, coffee. Vote!",
+      "cta": "اطلب من الرابط", "status": "Draft"
+    },
+    {
+      "week": 1, "date": "2027-02-02", "best_time": "21:30", "platform": "TikTok",
+      "pillar": "خلف الكواليس", "topic": "Barista POV", "format": "POV video 25s",
+      "language": "Saudi Najdi",
+      "hook": "POV: أنت باريستا والزبون يقول «عادي أي شي»",
+      "video_script": "| 1 | 0–3s | Counter, customer shrugs | Handheld | VO: «عادي أي شي» | Café ambience | ON-SCREEN: POV: الزبون يقول عادي أي شي |\n| 2 | 3–15s | Barista panics, 5 cups lined up | Jump cuts | VO: (silent, reaction) | Trending local sound | ON-SCREEN: أي شي يعني وشو؟ |\n| 3 | 15–25s | Customer picks the plain Saudi coffee | Close-up | VO: «اكتب بالتعليقات وش تطلب؟» | Sound out | ON-SCREEN: وأنت وش تطلب؟ |",
+      "caption": "كلنا مرينا فيها 😅 وش طلبك الدايم؟",
+      "back_translation": "We've all been there. What's your usual order?",
+      "hashtags": "#قهوة #الرياض #باريستا #fyp",
+      "trending_audio_note": "Scene 2: trending local comedic sound, editor picks the week of posting",
+      "cta": "اكتب طلبك بالتعليقات", "status": "Draft"
+    },
+    {
+      "week": 3, "date": "2027-02-17", "best_time": "13:00", "platform": "Instagram",
+      "pillar": "يوم التأسيس", "topic": "Saudi coffee heritage carousel", "format": "Carousel (5 slides)",
+      "language": "White Arabic",
+      "hook": "فنجان واحد… وثلاث مئة سنة من الحكايات",
+      "carousel_slides": "S1: فنجان واحد… وثلاث مئة سنة | S2: الهيل والزعفران: ليش؟ | S3: آداب الضيافة: اليمين أولاً | S4: هزّ الفنجان يعني «كفاية» | S5: احتفل معنا بيوم التأسيس، ضيافة مجانية 22 فبراير",
+      "visual": "Warm earth tones, Sadu pattern border, RTL text right-aligned, dallah illustration",
+      "caption": "كم معلومة كنت تعرفها؟ 👇 احفظ البوست وشاركه مع أهلك",
+      "back_translation": "How many did you know? Save and share with family",
+      "hashtags": "#يوم_التأسيس #القهوة_السعودية #FoundingDay",
+      "cta": "احفظ وشارك", "status": "Draft"
+    },
+    {
+      "week": 4, "date": "2027-02-22", "best_time": "09:00", "platform": "X",
+      "pillar": "يوم التأسيس", "occasion": "يوم التأسيس", "topic": "Founding Day greeting + offer",
+      "format": "Image post",
+      "hook": "يوم بدينا… والقهوة حاضرة",
+      "caption": "يوم بدينا… والقهوة حاضرة ☕🇸🇦 ضيافتك علينا اليوم في كل فروعنا. وش أول ذكرى لك مع القهوة السعودية؟",
+      "back_translation": "The day we began, and coffee was there. Your welcome cup is on us today. What's your first memory of Saudi coffee?",
+      "hashtags": "#يوم_التأسيس",
+      "cta": "زورونا اليوم", "status": "Draft"
+    }
+  ]
+}

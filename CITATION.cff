@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use CMO Local Assistant in your marketing, localization, or AI agent workflow, please cite it as below."
+title: "CMO Local Assistant"
+version: 1.0.0
+date-released: 2026-12-29
+url: "https://github.com/mohamedsaadtaha-cmd/cmo-local-assistant"
+repository-code: "https://github.com/mohamedsaadtaha-cmd/cmo-local-assistant"
+license: MIT
+authors:
+  - family-names: "Taha"
+    given-names: "Mohamed Saad"
+    affiliation: "Mazad Global"
+    email: "mohamed.saadtaha@gmail.com"
+abstract: >-
+  Senior regional Chief Marketing Officer (CMO) and cultural localization skill
+  for AI coding agents (Google Antigravity, Claude Code, Cursor, Codex, and Gemini CLI)
+  covering 19 MENA and Turkey markets. Includes native Arabic dialect localization,
+  data-driven platform selection, 15+ platform-native content profiles, Arabic/Turkish
+  SEO, video scripts, social media audits, competitor gap analysis, and an automated
+  Python builder for styled RTL Excel, CSV, and ICS monthly content calendars.
+keywords:
+  - cmo
+  - mena-marketing
+  - arabic-marketing
+  - turkey-marketing
+  - dialect-localization
+  - arabic-seo
+  - social-media-strategy
+  - content-calendar
+  - rtl-excel
+  - competitor-analysis
+  - agent-skills
+  - google-antigravity
+  - claude-code
+  - mohamed-saad-taha
